@@ -1,5 +1,5 @@
 {
-	"name": "@sirosuzume/mcp-tsmorph-refactor",
+	"name": "@iflow-mcp/mcp-ts-morph",
 	"version": "0.2.9",
 	"description": "ts-morph を利用した MCP リファクタリングサーバー",
 	"main": "dist/index.js",
